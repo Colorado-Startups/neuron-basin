@@ -15,7 +15,7 @@ flowchart LR
 | A question | [Discussions](https://github.com/Colorado-Startups/neuron-basin/discussions), in Q&A (`#24`) |
 | An idea | [Discussions](https://github.com/Colorado-Startups/neuron-basin/discussions), in Ideas (`#23`) |
 | A fact that is wrong or now verifiable | The **Fact correction** issue form. Bring the source |
-| An organisation that belongs on the map | The **Add your organisation** issue form, with a public source |
+| An organization that belongs on the map | The **Add your organization** issue form, with a public source |
 | A page that is hard to see, hear, read, or use | The **Accessibility problem** issue form |
 | A page or an `/mcp` tool that is broken | The **Site or MCP problem** issue template |
 | A check or workflow that misbehaved | The **Tooling** issue form |

@@ -24,7 +24,7 @@ The [Colorado Startups](https://coloradostartups.org) region spanning Fitzsimons
 | MCP endpoint | [`genomebasin.co/mcp`](https://genomebasin.co/mcp) |
 | Brand & Hero Agents | Pinned to [`Colorado-Startups/brand@v5.10.0`](https://github.com/Colorado-Startups/brand/releases/tag/v5.10.0) (Decision 147). Colorado Startups keepers and Colympus teammates are Hero Agents powered by AI and run by Colorado Startups, with human review. |
 | Project board | [Board #24 ("Neuron Basin")](https://github.com/orgs/Colorado-Startups/projects/24) |
-| Discussions | [#22 Welcome](https://github.com/Colorado-Startups/neuron-basin/discussions/22) | [#23 Roadmap](https://github.com/Colorado-Startups/neuron-basin/discussions/23) | [#24 Q&A](https://github.com/Colorado-Startups/neuron-basin/discussions/24) |
+| Discussions | [#22 Welcome](https://github.com/Colorado-Startups/neuron-basin/discussions/22), [#23 Roadmap](https://github.com/Colorado-Startups/neuron-basin/discussions/23), [#24 Q&A](https://github.com/Colorado-Startups/neuron-basin/discussions/24) |
 | Wiki | [wiki/Home.md](wiki/Home.md) (manual mirror via `.github/workflows/wiki.yml` until 1-click GitHub Wiki Home page creation) |
 | Region directory | [coloradostartups.org/regions/genome-basin/](https://coloradostartups.org/regions/genome-basin/) |
 | Footprint | 95 sq mi / 1x Silicon Valley |
