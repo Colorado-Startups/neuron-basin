@@ -2,16 +2,16 @@
 
 | Report | Where |
 | --- | --- |
-| Preferred | [GitHub private vulnerability reporting](https://github.com/Colorado-Startups/genome-basin/security/advisories/new) |
+| Preferred | [GitHub private vulnerability reporting](https://github.com/Colorado-Startups/neuron-basin/security/advisories/new) |
 | Email | info@coloradostartups.org |
-| Machine-readable | [`/.well-known/security.txt`](https://genomebasin.co/.well-known/security.txt) (RFC 9116) |
+| Machine-readable | [`/.well-known/security.txt`](https://genomebasin.co/.well-known/security.txt) (RFC 9116; active during domain transition) |
 | Never | A public issue |
 
 No bounty. Acknowledgement within seven days is the goal.
 
 ## Risks
 
-Genome Basin is public documentation and regional data (`genomebasin.co`, built from `Colorado-Startups/website`): no user accounts, data-storing forms, or private credentials in normal operation.
+Neuron Basin (formerly Genome Basin) is public documentation and regional data (`genomebasin.co`, built from `Colorado-Startups/website`): no user accounts, data-storing forms, or private credentials in normal operation.
 
 | Realistic risk, in order | Guard |
 | --- | --- |
