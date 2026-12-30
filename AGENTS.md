@@ -4,7 +4,7 @@ Instructions for every coding agent in `Colorado-Startups/neuron-basin`. They bi
 
 | Topic | Rule |
 | --- | --- |
-| What this repo is | The [Colorado Startups](https://coloradostartups.org) region for Fitzsimons Innovation Community and CU Anschutz west toward central Denver, holding regional substance, geography, and `data/` (live hub `neuron-basin.coloradostartups.org` and `data/*.json` `"region": "neuron-basin"`, Brand Decision 152) |
+| What this repo is | The [Colorado Startups](https://coloradostartups.org) region for Fitzsimons Innovation Community and CU Anschutz west toward central Denver, holding regional substance, geography, and `data/` (renamed from Genome Basin on `2026-12-27`; `genomebasin.co` and `biosciencebasin.co` 301-redirect to `neuron-basin.coloradostartups.org`, Brand Decision 152) |
 | Flagship project | [Colorado-Startups/neural-halo](https://github.com/Colorado-Startups/neural-halo) ([Project Board #68](https://github.com/orgs/Colorado-Startups/projects/68), strictly non-invasive optical and quantum brain-body interface) |
 | Geography | Core cities: `Aurora`, `Glendale`, and `Cherry Hills Village`. Nearby: `Sheridan`, `Commerce City`. Footprint: `95 sq mi / 1x Silicon Valley` |
 | Next work | [Project Board #24 ("Neuron Basin")](https://github.com/orgs/Colorado-Startups/projects/24) |

@@ -17,7 +17,7 @@ The [Colorado Startups](https://coloradostartups.org) region spanning Fitzsimons
 
 | Metric | Value |
 | --- | --- |
-| Live site | [neuron-basin.coloradostartups.org](https://neuron-basin.coloradostartups.org) (`biosciencebasin.co` and `genomebasin.co` redirect here) |
+| Live site | [neuron-basin.coloradostartups.org](https://neuron-basin.coloradostartups.org) (`biosciencebasin.co` and `genomebasin.co` 301-redirect here) |
 | Site runtime | Built from [Colorado-Startups/website](https://github.com/Colorado-Startups/website/tree/main/sites/neuron-basin) (`@cs/region`) |
 | MCP endpoint | [`neuron-basin.coloradostartups.org/mcp`](https://neuron-basin.coloradostartups.org/mcp) |
 | Brand & Hero Agents | Pinned to [`Colorado-Startups/brand@v6.1.0`](https://github.com/Colorado-Startups/brand/releases/tag/v6.1.0) (Decisions 147, 152, and 153). Colorado Startups keepers and Colympus teammates are Hero Agents powered by AI and run by Colorado Startups, with human review. |

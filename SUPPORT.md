@@ -1,6 +1,6 @@
 # Support
 
-Neuron Basin is the Colorado Startups region for Fitzsimons Innovation Community and CU Anschutz west toward central Denver (core cities Aurora, Glendale, and Cherry Hills Village, with Sheridan and Commerce City nearby). `neuron-basin.coloradostartups.org` remains active until the coordinated Brand/Website cutover PR lands (`biosciencebasin.co` 301-redirects there).
+Neuron Basin is the Colorado Startups region for Fitzsimons Innovation Community and CU Anschutz west toward central Denver (core cities Aurora, Glendale, and Cherry Hills Village, with Sheridan and Commerce City nearby). `biosciencebasin.co` and `genomebasin.co` 301-redirect to `neuron-basin.coloradostartups.org`.
 
 ```mermaid
 flowchart LR
