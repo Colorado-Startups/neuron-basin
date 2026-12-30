@@ -4,7 +4,7 @@ body:
     id: question
     attributes:
       label: Your question
-      description: About Genome Basin, `genomebasin.co`, `/mcp`, the checks, or how to contribute.
+      description: About Neuron Basin, `neuron-basin.coloradostartups.org`, `/mcp`, the checks, or how to contribute.
     validations:
       required: true
   - type: textarea

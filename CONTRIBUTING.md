@@ -11,7 +11,7 @@ flowchart LR
   M --> W["Live site builds from Colorado-Startups/website"]
 ```
 
-Neuron Basin (formerly Genome Basin) is open to everyone. Corrections, primary sources, organizations, tooling fixes, and good questions all count. You do not need to be an engineer to help.
+Neuron Basin is open to everyone. Corrections, primary sources, organizations, tooling fixes, and good questions all count. You do not need to be an engineer to help.
 
 ## Ways to help
 

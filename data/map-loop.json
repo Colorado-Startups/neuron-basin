@@ -1,9 +1,9 @@
 {
   "type": "Feature",
-  "id": "genome-basin",
+  "id": "neuron-basin",
   "properties": {
-    "id": "genome-basin",
-    "name": "Genome Basin",
+    "id": "neuron-basin",
+    "name": "Neuron Basin",
     "cities": [
       "Aurora",
       "Glendale",

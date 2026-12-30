@@ -1,7 +1,5 @@
 # Neuron Basin Wiki
 
-*Formerly **Genome Basin**. `genomebasin.co` remains active until the coordinated Brand/Website cutover PR lands.*
-
 ```mermaid
 flowchart LR
   NB["Neuron Basin<br/>Aurora · Glendale · Cherry Hills Village"] --> A["CU Anschutz & Fitzsimons<br/>95 sq mi · Regional Data"]
