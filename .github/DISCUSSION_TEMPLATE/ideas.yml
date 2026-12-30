@@ -8,13 +8,13 @@ body:
     id: idea
     attributes:
       label: The idea
-      description: What would change in the regional directory, site (`genomebasin.co`), `/mcp`, or tooling?
+      description: What would change in the regional directory, site (`neuron-basin.coloradostartups.org`), `/mcp`, or tooling?
     validations:
       required: true
   - type: textarea
     id: why
     attributes:
-      label: Why it makes Genome Basin better
+      label: Why it makes Neuron Basin better
       description: Who it helps, or which gap or inaccuracy it addresses.
     validations:
       required: true

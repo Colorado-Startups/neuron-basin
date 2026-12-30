@@ -7,13 +7,13 @@ body:
   - type: markdown
     attributes:
       value: |
-        Use this when a fact about Genome Basin, Fitzsimons Innovation Community, CU Anschutz, or a listed organisation should be updated or corrected.
+        Use this when a fact about Neuron Basin, Fitzsimons Innovation Community, CU Anschutz, or a listed organisation should be updated or corrected.
   - type: input
     id: location
     attributes:
       label: Page or file
-      description: The URL on genomebasin.co or path in the repository.
-      placeholder: https://genomebasin.co/
+      description: The URL on neuron-basin.coloradostartups.org or path in the repository.
+      placeholder: https://neuron-basin.coloradostartups.org/
     validations: { required: true }
   - type: textarea
     id: evidence

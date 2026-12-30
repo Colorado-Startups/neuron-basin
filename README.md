@@ -1,12 +1,10 @@
 # Neuron Basin
 
-*Formerly **Genome Basin** (`Colorado-Startups/genome-basin` redirects here). `genomebasin.co` and `data/*.json` `"region": "genome-basin"` remain active until the coordinated Brand/Website cutover PR lands.*
-
-<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.10.0/dist/crests/genome-basin-512.png" alt="Neuron Basin crest (transitioning from Genome Basin)" width="72">
+<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v6.1.0/dist/crests/neuron-basin-512.png" alt="Neuron Basin crest" width="72">
 
 The [Colorado Startups](https://coloradostartups.org) region spanning Fitzsimons Innovation Community and CU Anschutz in central Aurora west toward Denver. Core cities are **Aurora**, **Glendale**, and **Cherry Hills Village**, with **Sheridan** and **Commerce City** nearby.
 
-[![Map of Neuron Basin](https://coloradostartups.org/maps/genome-basin.svg)](https://coloradostartups.org/regions/genome-basin/)
+[![Map of Neuron Basin](https://coloradostartups.org/maps/neuron-basin.svg)](https://coloradostartups.org/regions/neuron-basin/)
 
 ## Flagship open-source community project: Neural Halo
 
@@ -19,14 +17,14 @@ The [Colorado Startups](https://coloradostartups.org) region spanning Fitzsimons
 
 | Metric | Value |
 | --- | --- |
-| Active site (transition) | [genomebasin.co](https://genomebasin.co) (`biosciencebasin.co` 301-redirects here; `neuronbasin.co` planned in Brand/Website cutover) |
-| Site runtime | Built from [Colorado-Startups/website](https://github.com/Colorado-Startups/website/tree/main/sites/genome-basin) (`@cs/region`) |
-| MCP endpoint | [`genomebasin.co/mcp`](https://genomebasin.co/mcp) |
-| Brand & Hero Agents | Pinned to [`Colorado-Startups/brand@v5.10.0`](https://github.com/Colorado-Startups/brand/releases/tag/v5.10.0) (Decision 147). Colorado Startups keepers and Colympus teammates are Hero Agents powered by AI and run by Colorado Startups, with human review. |
+| Live site | [neuron-basin.coloradostartups.org](https://neuron-basin.coloradostartups.org) (`biosciencebasin.co` and `neuron-basin.coloradostartups.org` redirect here) |
+| Site runtime | Built from [Colorado-Startups/website](https://github.com/Colorado-Startups/website/tree/main/sites/neuron-basin) (`@cs/region`) |
+| MCP endpoint | [`neuron-basin.coloradostartups.org/mcp`](https://neuron-basin.coloradostartups.org/mcp) |
+| Brand & Hero Agents | Pinned to [`Colorado-Startups/brand@v6.1.0`](https://github.com/Colorado-Startups/brand/releases/tag/v6.1.0) (Decisions 147, 152, and 153). Colorado Startups keepers and Colympus teammates are Hero Agents powered by AI and run by Colorado Startups, with human review. |
 | Project board | [Board #24 ("Neuron Basin")](https://github.com/orgs/Colorado-Startups/projects/24) |
 | Discussions | [#22 Welcome](https://github.com/Colorado-Startups/neuron-basin/discussions/22), [#23 Roadmap](https://github.com/Colorado-Startups/neuron-basin/discussions/23), [#24 Q&A](https://github.com/Colorado-Startups/neuron-basin/discussions/24) |
 | Wiki | [wiki/Home.md](wiki/Home.md) (manual mirror via `.github/workflows/wiki.yml` until 1-click GitHub Wiki Home page creation) |
-| Region directory | [coloradostartups.org/regions/genome-basin/](https://coloradostartups.org/regions/genome-basin/) |
+| Region directory | [coloradostartups.org/regions/neuron-basin/](https://coloradostartups.org/regions/neuron-basin/) |
 | Footprint | 95 sq mi / 1x Silicon Valley |
 | Core cities | Aurora, Glendale, Cherry Hills Village (nearby: Sheridan, Commerce City) |
 | Anchor corridor | Fitzsimons Innovation Community / CU Anschutz west toward central Denver |
@@ -36,9 +34,9 @@ The [Colorado Startups](https://coloradostartups.org) region spanning Fitzsimons
 
 ```mermaid
 flowchart LR
-  Repo["Colorado-Startups/neuron-basin<br/>Doctrine, wiki/ &amp; data/"] --> Web["Colorado-Startups/website<br/>region/ + sites/genome-basin/"]
+  Repo["Colorado-Startups/neuron-basin<br/>Doctrine, wiki/ &amp; data/"] --> Web["Colorado-Startups/website<br/>region/ + sites/neuron-basin/"]
   Hubs["6 Data Hubs + D1"] --> Web
-  Web --> Site["genomebasin.co + /mcp"]
+  Web --> Site["neuron-basin.coloradostartups.org + /mcp"]
   Repo --> Halo["Colorado-Startups/neural-halo<br/>Flagship Open-Source Project"]
 ```
 
