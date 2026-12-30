@@ -1,9 +1,12 @@
 name: wiki
 
 # Mirrors wiki/ into the repo's GitHub wiki (<repo>.wiki.git).
-# Manual-only (workflow_dispatch) until the first Wiki Home page is created
-# once in the GitHub web UI. Re-enable push: branches: [main] afterward.
+# Note: in GitHub Settings > Features, create the first Wiki page once and keep
+# "Restrict editing to collaborators only" enabled so every change arrives by PR.
 on:
+  push:
+    branches: [main]
+    paths: ["wiki/**", ".github/workflows/wiki.yml"]
   workflow_dispatch:
 
 permissions:
